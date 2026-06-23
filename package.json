@@ -1,0 +1,17 @@
+{
+  "name": "unit-converter-agent",
+  "version": "1.0.0",
+  "description": "單位換算 AI Agent - 使用 Function Calling 實作單位轉換工具",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["chatbot", "unit-converter", "function-calling"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "openai": "^4.86.2"
+  }
+}
